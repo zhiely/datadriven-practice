@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/neat_goat_9663), committed
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-10-27 |
-| [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-09-23 |
+| [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-09-23 |
 | [Heard You the First Time](./practice/sql/heard-you-the-first-time) | SQL | Medium | 2026-09-21 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-09-21 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-09-21 |
