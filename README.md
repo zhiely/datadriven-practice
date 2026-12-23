@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/neat_goat_9663), committed
 | [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-09-21 |
 | [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-09-21 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-09-21 |
-| [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-09-10 |
+| [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-09-10 |
 
 <!-- datadriven:index:end -->
 
